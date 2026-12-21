@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "notes": {
+    "mermaidtest1": {
+      "title": "Mermaid deployment test",
+      "category": "",
+      "hash": "cafc84fa254dc6f27bb160b222b0581aeb07a10bde04df2825741307d961c757",
+      "assets": [],
+      "path": "notes/mermaidtest1.md"
+    },
+    "plainnotes01": {
+      "title": "Plain deployment test",
+      "category": "",
+      "hash": "c74e1699cb55ce1cc691e8d27747a040077eddebb89c03a2be82d80cd166dc85",
+      "assets": [],
+      "path": "notes/plainnotes01.md"
+    }
+  },
+  "files": [
+    ".nojekyll",
+    "catalog.json",
+    "index.html",
+    "notes/mermaidtest1.md",
+    "notes/plainnotes01.md",
+    "publish-state.json",
+    "reader/appearance.css",
+    "reader/licenses.txt",
+    "reader/mermaid-a3d741fa426cf2b7bfc62b51179dd4ba3c76c7fa.js"
+  ]
+}

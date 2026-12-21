@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "notes": [
+    {
+      "id": "mermaidtest1",
+      "title": "Mermaid deployment test",
+      "category": "",
+      "path": "notes/mermaidtest1.md"
+    },
+    {
+      "id": "plainnotes01",
+      "title": "Plain deployment test",
+      "category": "",
+      "path": "notes/plainnotes01.md"
+    }
+  ]
+}
